@@ -16,8 +16,9 @@ colors can differ between Source mode, Live Preview and Reading view.
    and [theme.css](https://raw.githubusercontent.com/mlwelles/obsidian-cathode-grove/main/theme.css) into
    `<vault>/.obsidian/themes/Cathode-grove/`. If your vault uses a custom
    configuration folder, replace `.obsidian` with that folder's name.
-3. In Settings → Appearance, choose Cathode-grove and set the base color scheme
-   to Dark. If the theme is absent from the list, restart Obsidian.
+3. Reopen Settings → Appearance to refresh the installed theme list, then choose
+   Cathode-grove and set the base color scheme to Dark. If the theme is still
+   absent from the list, restart Obsidian.
 
 The theme uses background `#040805`, text `#b8ffca` and accent `#1eff5a`.
 It provides no light variant. CSS snippets and plugins can override its colors.
@@ -33,8 +34,9 @@ until you have checked the new version; restore both files to undo the upgrade.
 
 The declared minimum is Obsidian 1.0.0, following its
 [theme migration guide](https://obsidian.md/blog/1-0-theme-migration-guide/);
-compatibility with that version has not been tested. Rendering has not yet been
-verified in Obsidian on desktop or mobile.
+compatibility with that version has not been tested. Colors were verified in
+Source mode, Live Preview and Reading view on Linux with Obsidian 1.15.1.
+macOS and mobile have not been tested.
 
 Run `make check` with Python 3 to validate the manifest, dark-only CSS scope,
 color-only declarations and text contrast. The checks require no Python packages.
