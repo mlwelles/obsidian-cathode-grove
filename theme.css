@@ -1,0 +1,134 @@
+.theme-dark {
+  --color-base-00: #040805;
+  --color-base-05: #0b140e;
+  --color-base-10: #0b140e;
+  --color-base-20: #112319;
+  --color-base-25: #173020;
+  --color-base-30: #285637;
+  --color-base-35: #285637;
+  --color-base-40: #789e82;
+  --color-base-50: #789e82;
+  --color-base-60: #7fa88a;
+  --color-base-70: #7fa88a;
+  --color-base-100: #b8ffca;
+
+  --background-primary: #040805;
+  --background-primary-alt: #0b140e;
+  --background-secondary: #0b140e;
+  --background-secondary-alt: #112319;
+  --background-modifier-hover: #173020;
+  --background-modifier-active-hover: #112f1c;
+  --background-modifier-border: #285637;
+  --background-modifier-border-hover: #7fa88a;
+  --background-modifier-border-focus: #1eff5a;
+  --background-modifier-form-field: #040805;
+  --background-modifier-message: #112319;
+  --background-modifier-error: #f07888;
+  --background-modifier-error-hover: #f07888;
+  --background-modifier-success: #1eff5a;
+
+  --text-normal: #b8ffca;
+  --text-muted: #7fa88a;
+  --text-faint: #789e82;
+  --text-on-accent: #040805;
+  --text-on-accent-inverted: #040805;
+  --text-accent: #1eff5a;
+  --text-accent-hover: #b8ffca;
+  --text-success: #1eff5a;
+  --text-warning: #dfbd73;
+  --text-error: #f07888;
+  --text-selection: #112f1c;
+  --text-highlight-bg: #112f1c;
+  --caret-color: #1eff5a;
+
+  --accent-h: 136;
+  --accent-s: 100%;
+  --accent-l: 55.8823529412%;
+  --color-accent: #1eff5a;
+  --color-accent-1: #1eff5a;
+  --color-accent-2: #1eff5a;
+  --interactive-normal: #112319;
+  --interactive-hover: #173020;
+  --interactive-accent: #1eff5a;
+  --interactive-accent-hover: #1eff5a;
+  --color-red: #f07888;
+  --color-orange: #dfbd73;
+  --color-yellow: #dfbd73;
+  --color-green: #1eff5a;
+  --color-cyan: #73cbbd;
+  --color-blue: #82aee8;
+  --color-purple: #b89bd8;
+  --color-pink: #b89bd8;
+  --color-red-rgb: 240, 120, 136;
+  --color-orange-rgb: 223, 189, 115;
+  --color-yellow-rgb: 223, 189, 115;
+  --color-green-rgb: 30, 255, 90;
+  --color-cyan-rgb: 115, 203, 189;
+  --color-blue-rgb: 130, 174, 232;
+  --color-purple-rgb: 184, 155, 216;
+  --color-pink-rgb: 184, 155, 216;
+
+  --code-background: #0b140e;
+  --code-normal: #b8ffca;
+  --code-comment: #7fa88a;
+  --code-function: #b8ffca;
+  --code-important: #dfbd73;
+  --code-keyword: #1eff5a;
+  --code-operator: #1eff5a;
+  --code-property: #b8ffca;
+  --code-punctuation: #7fa88a;
+  --code-string: #73cbbd;
+  --code-tag: #b89bd8;
+  --code-value: #b89bd8;
+
+  --link-color: #1eff5a;
+  --link-color-hover: #b8ffca;
+  --link-external-color: #1eff5a;
+  --link-external-color-hover: #b8ffca;
+  --link-unresolved-color: #dfbd73;
+  --nav-item-color: #7fa88a;
+  --nav-item-color-hover: #b8ffca;
+  --nav-item-color-active: #b8ffca;
+  --nav-item-background-hover: #173020;
+  --nav-item-background-active: #112f1c;
+  --nav-collapse-icon-color: #789e82;
+  --nav-collapse-icon-color-collapsed: #789e82;
+  --tab-text-color: #7fa88a;
+  --tab-text-color-active: #b8ffca;
+  --tab-text-color-focused-active: #b8ffca;
+  --tab-text-color-focused-active-current: #b8ffca;
+  --tab-background-active: #040805;
+  --titlebar-background: #0b140e;
+  --titlebar-background-focused: #0b140e;
+  --titlebar-text-color: #7fa88a;
+  --titlebar-text-color-focused: #b8ffca;
+  --ribbon-background: #0b140e;
+  --ribbon-background-collapsed: #0b140e;
+  --status-bar-background: #0b140e;
+  --status-bar-text-color: #7fa88a;
+  --icon-color: #7fa88a;
+  --icon-color-hover: #b8ffca;
+  --icon-color-active: #1eff5a;
+  --icon-color-focused: #1eff5a;
+  --tag-color: #1eff5a;
+  --tag-color-hover: #b8ffca;
+  --tag-background: #112319;
+  --tag-background-hover: #173020;
+  --checkbox-color: #1eff5a;
+  --checkbox-color-hover: #1eff5a;
+  --checkbox-marker-color: #040805;
+  --checkbox-border-color: #7fa88a;
+  --checklist-done-color: #789e82;
+}
+
+.theme-dark ::selection {
+  color: #b8ffca;
+  background-color: #112f1c;
+}
+
+/* The syntax engines expose types outside the shared code variables. */
+.theme-dark .cm-type,
+.theme-dark .cm-variable-3,
+.theme-dark .token.class-name {
+  color: #82aee8;
+}
