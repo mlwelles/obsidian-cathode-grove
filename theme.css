@@ -132,3 +132,7 @@
 .theme-dark .token.class-name {
   color: #82aee8;
 }
+
+.theme-dark .token.deleted {
+  color: #f07888;
+}

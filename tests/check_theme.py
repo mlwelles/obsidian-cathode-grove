@@ -27,6 +27,7 @@ def check_css(css):
     rule = re.compile(r'([^{}]+)\{([^{}]*)\}')
     assert not rule.sub('', css).strip(), 'Malformed or nested CSS'
     variables = {}
+    styles = {}
     for selectors, body in rule.findall(css):
         for selector in selectors.split(','):
             assert re.match(r'^\.theme-dark(?:\s|$)', selector.strip()), selector
@@ -34,6 +35,8 @@ def check_css(css):
             if not declaration.strip():
                 continue
             name, value = map(str.strip, declaration.split(':', 1))
+            for selector in selectors.split(','):
+                styles.setdefault(selector.strip(), {})[name] = value
             assert name.startswith('--') or name in ('color', 'background-color'), name
             assert not re.search(r'font|size|spacing|width|height|opacity|animation|transition', name), name
             if name in ('--accent-h', '--accent-s', '--accent-l'):
@@ -49,6 +52,7 @@ def check_css(css):
                 assert selectors.strip() == '.theme-dark', selectors
                 assert name not in variables, name
                 variables[name] = value
+    assert styles.get('.theme-dark .token.deleted', {}).get('color') == '#f07888', 'Reading view deletion color'
     expected = {
         '--background-primary': '#040805', '--text-normal': '#b8ffca',
         '--interactive-accent': '#1eff5a', '--text-on-accent': '#040805',
@@ -92,6 +96,8 @@ for broken in (css.replace('.theme-dark', '.theme-light', 1),
                css.replace('--text-normal: #b8ffca', '--text-normal: #040805'),
                css.replace('--text-faint: #789e82', '--text-faint: #285637'),
                css.replace('--code-important: #dfbd73', '--code-important: #285637'),
+               css.replace('.token.deleted', '.token.inserted'),
+               css.replace('.token.deleted {\n  color: #f07888;', '.token.deleted {\n  color: #b89bd8;'),
                css + '\n.theme-dark { font-size: 20px; }'):
     try:
         check_css(broken)
