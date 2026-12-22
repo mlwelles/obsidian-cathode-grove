@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "obsidian_cathode_grove",
+  "project_id": "7f7a0a24-fb9c-4656-aaa8-a112d9755d3c"
+}
